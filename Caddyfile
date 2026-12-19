@@ -1,0 +1,4 @@
+{$DOMAIN} {
+	encode gzip zstd
+	reverse_proxy n8n:5678
+}
